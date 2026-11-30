@@ -1,168 +1,20 @@
 {
-  "generated_at": "2026-11-19T14:38:34Z",
+  "generated_at": "2026-11-30T21:40:20Z",
   "n_offers": 100,
   "offers": [
     {
-      "url": "https://www.adzuna.fr/details/5966621563?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-15T07:59:59Z",
-      "id": "adz_5966621563",
+      "url": "https://www.adzuna.fr/details/5981250872?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T04:21:42Z",
+      "id": "adz_5981250872",
       "source": "adzuna",
-      "title": "STAGE - INGENIEUR INFORMATIQUE PHYTON F/H",
-      "company": "Safran",
-      "location": "France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": null,
-      "department": null,
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [
-        "Python"
-      ],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.2667,
-      "coverage": 1.0,
-      "matched": [
-        "Python"
-      ],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5967614953?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-16T11:01:33Z",
-      "id": "adz_5967614953",
-      "source": "adzuna",
-      "title": "Stage - Ingénieur Informatique - Développement macro - V&V F/H",
-      "company": "Direct Emploi",
-      "location": "Rhône, Auvergne-Rhône-Alpes",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Auvergne-Rhône-Alpes",
-      "department": "Rhône",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement",
-        "Test / Qualité"
-      ],
-      "required_skills": [
-        "Python",
-        "VBA"
-      ],
-      "responsibilities": [
-        "Intégration dans le Framework Framatome des macros du fournisseur",
-        "Ecriture de nouvelles macros"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.2,
-      "coverage": 0.5,
-      "matched": [
-        "Python"
-      ],
-      "gaps": [
-        "VBA"
-      ]
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960918743?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T04:11:54Z",
-      "id": "adz_5960918743",
-      "source": "adzuna",
-      "title": "Alternance Développeur Backend Java - Rennes H/F",
-      "company": "ISCOD",
-      "location": "Rennes, Ille-et-Vilaine",
-      "is_apprenticeship": true,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Bretagne",
-      "department": "Ille-et-Vilaine",
-      "city": "Rennes",
-      "offer_types": [
-        "Alternance"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [
-        "Java"
-      ],
-      "responsibilities": [
-        "Develop and maintain the code of our platform"
-      ],
-      "experience_required": "de niveau 4 à niveau 7 (Bac, Bac 2, Bachelor/Bac 3 ou Mastère/Bac 5)",
-      "compensation_mentioned": null,
-      "score": 0.2,
-      "coverage": 1.0,
-      "matched": [
-        "Java"
-      ],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5957679772?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-08T05:31:56Z",
-      "id": "adz_5957679772",
-      "source": "adzuna",
-      "title": "Stage - Ingénieur Informatique - Développement macro - V&V F/H",
+      "title": "Stage Développement Java/Angular - Belfort",
       "company": "Forums Talents Handicap",
-      "location": "Rhône, Auvergne-Rhône-Alpes",
+      "location": "Territoire de Belfort, Bourgogne-Franche-Comté",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
-      "region": "Auvergne-Rhône-Alpes",
-      "department": "Rhône",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement",
-        "Test / Qualité"
-      ],
-      "required_skills": [
-        "Python",
-        "VBA"
-      ],
-      "responsibilities": [
-        "Intégration dans le Framework Framatome des macros du fournisseur",
-        "Ecriture de nouvelles macros"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.2,
-      "coverage": 0.5,
-      "matched": [
-        "Python"
-      ],
-      "gaps": [
-        "VBA"
-      ]
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5961482951?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T11:07:48Z",
-      "id": "adz_5961482951",
-      "source": "adzuna",
-      "title": "Stage : Stage : Développement et industrialisation d'un portail universel de revue d'habilitation F/H",
-      "company": "Orange",
-      "location": "France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": null,
-      "department": null,
+      "region": "Bourgogne-Franche-Comté",
+      "department": "Territoire de Belfort",
       "city": null,
       "offer_types": [
         "Stage"
@@ -171,39 +23,1076 @@
         "Développement"
       ],
       "required_skills": [
-        "GitLab",
-        "Kibana"
+        "Java",
+        "Angular"
       ],
       "responsibilities": [
-        "Contribuer au développement et à l'industrialisation d'un portail centralisant les revues d'habilitations du SI Orange Money",
-        "Collecter et consolider des droits issus de plusieurs systèmes",
-        "Présenter les droits dans une interface commune"
+        "Maintenance de l’application : développement de correctifs légers et d’évolutions en Java (back) et en Angular (front)",
+        "Support à l’équipe métier",
+        "Réalisation des tests unitaires",
+        "Proposer des solutions adaptées",
+        "Correction de bugs identifiés"
+      ],
+      "experience_required": "Etudiant(e) en 5ème année d'école d'ingénie…",
+      "compensation_mentioned": null,
+      "score": 0.15,
+      "coverage": 0.5,
+      "matched": [
+        "Java"
+      ],
+      "gaps": [
+        "Angular"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978991864?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T04:19:08Z",
+      "id": "adz_5978991864",
+      "source": "adzuna",
+      "title": "Stage - Conception et développement d'une passerelle DDS-Web en C++ et d'une bibliothèque JavaScript associée - Défense & Sécurité - Aix en Provence",
+      "company": "Forums Talents Handicap",
+      "location": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement"
+      ],
+      "required_skills": [
+        "C++",
+        "JavaScript"
+      ],
+      "responsibilities": [
+        "Conception et développement d'une passerelle DDS-Web en C++",
+        "Conception et développement d'une bibliothèque JavaScript associée"
       ],
       "experience_required": null,
       "compensation_mentioned": null,
       "score": 0.15,
       "coverage": 0.5,
       "matched": [
-        "Git"
+        "JavaScript"
       ],
       "gaps": [
-        "Kibana"
+        "C++"
       ]
     },
     {
-      "url": "https://www.adzuna.fr/details/5967615237?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-16T11:01:36Z",
-      "id": "adz_5967615237",
+      "url": "https://www.adzuna.fr/details/5983465584?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-30T18:17:37Z",
+      "id": "adz_5983465584",
       "source": "adzuna",
-      "title": "Technicien Automatisme et Informatique Industrielle - Stage - H/F",
-      "company": "Assystem",
-      "location": "Drôme, Auvergne-Rhône-Alpes",
+      "title": "STAGE - Ingénieur Réseaux - Outil de génération de flux IP haut débit - F/H",
+      "company": "Thales",
+      "location": "Cholet, Maine-et-Loire",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "city": "Cholet",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Réseaux / Cybersécurité"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5983424217?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-30T16:24:43Z",
+      "id": "adz_5983424217",
+      "source": "adzuna",
+      "title": "Ingénieur(e) IA : Schémas & Jumeau Numérique H/F (Stage)",
+      "company": "CAPGEMINI FRANCE",
+      "location": "Issy-les-Moulineaux, Boulogne-Billancourt",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "city": "Issy-les-Moulineaux",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Data / IA"
+      ],
+      "required_skills": [
+        "Process Flow Diagrams (PFD)"
+      ],
+      "responsibilities": [
+        "développer des méthodes permettant d'analyser des schémas de procédés industriels",
+        "extraire les informations et les intégrer dans un jumeau numérique",
+        "réaliser l'analyse d'image pour reconnaître les équipements, les textes et les connexions",
+        "reconstituer et décrire la structure"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Process Flow Diagrams (PFD)"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5982734605?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-29T18:05:04Z",
+      "id": "adz_5982734605",
+      "source": "adzuna",
+      "title": "STAGE – Ingénieur Agentic AI Optimisation Trafic Ferroviaire H/F",
+      "company": "Hitachi",
+      "location": "Vélizy-Villacoublay, Versailles",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "city": "Vélizy-Villacoublay",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5982245256?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-29T04:19:55Z",
+      "id": "adz_5982245256",
+      "source": "adzuna",
+      "title": "Ingénieur(e) informatique industrielle - Stage",
+      "company": "Forums Talents Handicap",
+      "location": "Aix en Provence Sud-Ouest, Aix-en-Provence",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "city": "Aix en Provence Sud-Ouest",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Informatique industrielle / Embarqué"
+      ],
+      "required_skills": [
+        "SCADA",
+        "MES"
+      ],
+      "responsibilities": [
+        "Contribution active à la mise en oeuvre d'installations industrielles digitales",
+        "Déploiement d'un système de supervision d'usine (SCADA) et d'un système de pilotage de la production (MES) dans un environnement industriel complexe",
+        "Intégration des équipements"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "SCADA",
+        "MES"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981960904?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T18:15:22Z",
+      "id": "adz_5981960904",
+      "source": "adzuna",
+      "title": "Stage ouvrier - Gestion matériel informatique H/F",
+      "company": "Hitachi",
+      "location": "Vélizy-Villacoublay, Versailles",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "city": "Vélizy-Villacoublay",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Autre (informatique)"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981954437?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T18:10:07Z",
+      "id": "adz_5981954437",
+      "source": "adzuna",
+      "title": "Stage Ingénieur Développement, Automatisation outils informatiques – (H/F)",
+      "company": "Thales",
+      "location": "Cannes, Grasse",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "city": "Cannes",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981951918?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T18:08:15Z",
+      "id": "adz_5981951918",
+      "source": "adzuna",
+      "title": "Stage Chef de projet Développement Informatique Industrielle (H/F)",
+      "company": "MSL Circuits",
+      "location": "Beaugency, Orléans",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Centre",
+      "department": "Loiret",
+      "city": "Beaugency",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement",
+        "Informatique industrielle / Embarqué",
+        "Gestion de projet / Business"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981947989?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T18:04:40Z",
+      "id": "adz_5981947989",
+      "source": "adzuna",
+      "title": "Stagiaire Chargé(e) de Communication F/H",
+      "company": "GROUPE CCPA",
+      "location": "Bourgbarré, Janzé",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "city": "Bourgbarré",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981660038?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T11:12:19Z",
+      "id": "adz_5981660038",
+      "source": "adzuna",
+      "title": "Stage : Stage - Expertise / Recherche dans le domaine de la sécurité des réseaux IT F/H (2026-181419)",
+      "company": "Enedis",
+      "location": "Rhône, Auvergne-Rhône-Alpes",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
       "region": "Auvergne-Rhône-Alpes",
-      "department": "Drôme",
+      "department": "Rhône",
       "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Réseaux / Cybersécurité"
+      ],
+      "required_skills": [
+        "Web Application Firewall",
+        "load balancing solutions"
+      ],
+      "responsibilities": [
+        "contribuer au développement et à la mise en place de solutions de sécurité appelés Web Application Firewall",
+        "contribuer au développement et à la mise en place de solutions d'équilibrage de charges locales et distantes",
+        "mettre en œuvre des solutions d'automatisation des ressources développées"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Web Application Firewall",
+        "load balancing solutions"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981542177?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T08:50:58Z",
+      "id": "adz_5981542177",
+      "source": "adzuna",
+      "title": "Stage - Développeur d'outils informatiques et numériques F/H",
+      "company": "RTE - Réseau de transport d'électricité",
+      "location": "Marseille, Bouches-du-Rhône",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "city": "Marseille",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981540571?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T08:50:51Z",
+      "id": "adz_5981540571",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieur Validation Vérification et Intégration d'un système industriel critique - H/F",
+      "company": "Thales",
+      "location": "Bordeaux, Gironde",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Nouvelle-Aquitaine",
+      "department": "Gironde",
+      "city": "Bordeaux",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Informatique industrielle / Embarqué",
+        "Test / Qualité"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981523046?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T08:48:32Z",
+      "id": "adz_5981523046",
+      "source": "adzuna",
+      "title": "STAGE- Ingénieure / Ingénieur Informatique embarqué - Domaine Spatial",
+      "company": "ArianeGroup",
+      "location": "Les-Mureaux, Mantes-la-Jolie",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "city": "Les-Mureaux",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Informatique industrielle / Embarqué"
+      ],
+      "required_skills": [
+        "ADA"
+      ],
+      "responsibilities": [
+        "Comprendre les fonctionnalités et résultats produits par les deux suites d'outils d'analyses statiques et dynamiques du code source.",
+        "Identifier leur complémentarité et les possibilités de couplage"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "ADA"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981522640?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T08:48:29Z",
+      "id": "adz_5981522640",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieure / Ingénieur informatique",
+      "company": "ArianeGroup",
+      "location": "Vernon, Evreux",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Normandie",
+      "department": "Eure",
+      "city": "Vernon",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Autre (informatique)"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "participer aux activités de métrologie",
+        "développer des procédures de vérifications / étalonnages",
+        "assurer l'étalonnage et la vérification des moyens de mesures utilisés en production",
+        "assurer la conformité des produits spatiaux"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981522561?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T08:48:29Z",
+      "id": "adz_5981522561",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieure / Ingénieur en Informatique et Data appliqué à la Maintenance Prédictive",
+      "company": "ArianeGroup",
+      "location": "Saint-Médard-en-Jalles, Bordeaux",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Nouvelle-Aquitaine",
+      "department": "Gironde",
+      "city": "Saint-Médard-en-Jalles",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Data / IA"
+      ],
+      "required_skills": [
+        "Grafana"
+      ],
+      "responsibilities": [
+        "Création d'algorithmes de machine learning et développement de code pour la détection d'anomalies de machine",
+        "Gestion de bases de données",
+        "Création de dashboards via l'outil Grafana"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Grafana"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981472597?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T08:20:01Z",
+      "id": "adz_5981472597",
+      "source": "adzuna",
+      "title": "Stage - Assistant(e) technicien support informatique (H/F)",
+      "company": "BASSETTI",
+      "location": "Isère, Auvergne-Rhône-Alpes",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Assistance Utilisateur : Répondre aux demandes d'assistance des utilisateurs, résoudre les problèmes techniques et offrir un excellent service client.",
+        "Maintenance Pré…"
+      ],
+      "experience_required": "étudiant en informatique",
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981460016?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T08:04:55Z",
+      "id": "adz_5981460016",
+      "source": "adzuna",
+      "title": "Ingnieur(e) Informatique(H/F) - Stage",
+      "company": "AUMOVIO",
+      "location": "Toulouse, Haute-Garonne",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "city": "Toulouse",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Autre (informatique)"
+      ],
+      "required_skills": [
+        "capteurs",
+        "écrans",
+        "systèmes de freinage",
+        "logiciels",
+        "architectures",
+        "systèmes"
+      ],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "capteurs",
+        "écrans",
+        "systèmes de freinage",
+        "logiciels",
+        "architectures",
+        "systèmes"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981438972?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T07:47:49Z",
+      "id": "adz_5981438972",
+      "source": "adzuna",
+      "title": "Stage - Chef de projets Intégration IT (AD & Compliance)",
+      "company": "VINCI Energies Systèmes d'Information",
+      "location": "La Courneuve, Saint-Denis",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Seine-Saint-Denis",
+      "city": "La Courneuve",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Gestion de projet / Business"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981349351?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T05:54:02Z",
+      "id": "adz_5981349351",
+      "source": "adzuna",
+      "title": "Stage ALM (F/H)",
+      "company": "France Travail",
+      "location": "1er-Arrondissement, Lyon",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Rhône",
+      "city": "1er-Arrondissement",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981292174?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T05:07:53Z",
+      "id": "adz_5981292174",
+      "source": "adzuna",
+      "title": "Stage protection des données personnelles F/H",
+      "company": "Fnac Darty",
+      "location": "Ivry-sur-Seine, Créteil",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Val-de-Marne",
+      "city": "Ivry-sur-Seine",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Assister la direction Direction Protection des données du Groupe FNAC DARTY en participant aux actions du programme de mise en conformité au Règlement européen relatif à la protection des données personnelles (RGDP) et au Règlement européen relatif à l'Intelligence Artificielle (AI ACT)",
+        "Conseiller les opérationnels des différentes entités du Groupe FNAC DARTY sur les problématiques liées"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981292163?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T05:07:53Z",
+      "id": "adz_5981292163",
+      "source": "adzuna",
+      "title": "Stage - Bac 5 - Ingénieure/Ingénieur Maintenance F/H",
+      "company": "EDF",
+      "location": "Braud-et-Saint-Louis, L'Estuaire",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Nouvelle-Aquitaine",
+      "department": "Gironde",
+      "city": "Braud-et-Saint-Louis",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": "Bac 5",
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981250505?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T04:21:33Z",
+      "id": "adz_5981250505",
+      "source": "adzuna",
+      "title": "Stage – Bac 5 – Ingénieure/Ingénieur Maintenance F/H",
+      "company": "Forums Talents Handicap",
+      "location": "Gironde, Nouvelle-Aquitaine",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Nouvelle-Aquitaine",
+      "department": "Gironde",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981250233?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T04:21:25Z",
+      "id": "adz_5981250233",
+      "source": "adzuna",
+      "title": "Stage Ingénieure/Ingénieur - Déploiement outil informatique F/H",
+      "company": "Forums Talents Handicap",
+      "location": "Seine-Maritime, Normandie",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Normandie",
+      "department": "Seine-Maritime",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "DevOps / Cloud / Systèmes"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "analyse de l'état de santé des équipements industriels"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981250006?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T04:21:18Z",
+      "id": "adz_5981250006",
+      "source": "adzuna",
+      "title": "Stage - Concepteur développeur Projet informatique F/H",
+      "company": "Forums Talents Handicap",
+      "location": "Indre-et-Loire, Centre",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Centre",
+      "department": "Indre-et-Loire",
+      "city": "Centre",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981249767?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T04:21:13Z",
+      "id": "adz_5981249767",
+      "source": "adzuna",
+      "title": "Stage Informatique – Amélioration d'un outil de préparation des arrêts de tranche F/H",
+      "company": "Forums Talents Handicap",
+      "location": "Ain, Auvergne-Rhône-Alpes",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Ain",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Autre (informatique)"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981249753?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T04:21:12Z",
+      "id": "adz_5981249753",
+      "source": "adzuna",
+      "title": "Stage - Intelligence Artificielle au service des métiers de l'Optimisation Énergétique F/H",
+      "company": "Forums Talents Handicap",
+      "location": "Seine-Saint-Denis, Ile-de-France",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Seine-Saint-Denis",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Data / IA"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Support the DOAAT in data valorization",
+        "Develop innovative solutions"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5981249130?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-28T04:20:49Z",
+      "id": "adz_5981249130",
+      "source": "adzuna",
+      "title": "Stage Ingénieure/Ingénieur - Déploiement outil informatique F/H",
+      "company": "Forums Talents Handicap",
+      "location": "Seine-Maritime, Normandie",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Normandie",
+      "department": "Seine-Maritime",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "DevOps / Cloud / Systèmes"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5980905569?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-27T17:49:05Z",
+      "id": "adz_5980905569",
+      "source": "adzuna",
+      "title": "STAGE - Automatisation des tests applicatifs par l'IA - F/H",
+      "company": "Thales",
+      "location": "Vélizy-Villacoublay, Versailles",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "city": "Vélizy-Villacoublay",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Data / IA",
+        "Test / Qualité"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5980862699?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-27T16:23:18Z",
+      "id": "adz_5980862699",
+      "source": "adzuna",
+      "title": "Ingénieur(e) informatique industrielle - Stage H/F (Stage)",
+      "company": "CAPGEMINI FRANCE",
+      "location": "Aix en Provence Sud-Ouest, Aix-en-Provence",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "city": "Aix en Provence Sud-Ouest",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Informatique industrielle / Embarqué"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5980580346?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-27T11:12:13Z",
+      "id": "adz_5980580346",
+      "source": "adzuna",
+      "title": "Stage : Stage Industrialisation d'une solution IA agentique F/H",
+      "company": "Orange",
+      "location": "Tréguier, Lannion",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Bretagne",
+      "department": "Côtes-d'Armor",
+      "city": "Tréguier",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Data / IA"
+      ],
+      "required_skills": [
+        "IA",
+        "Model Context Protocol (MCP)"
+      ],
+      "responsibilities": [
+        "Industrialiser un démonstrateur dédié à la gestion des déplacements à l’étranger"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "IA",
+        "Model Context Protocol (MCP)"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5980337316?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-27T05:53:57Z",
+      "id": "adz_5980337316",
+      "source": "adzuna",
+      "title": "Stage - expertise / recherche dans le domaine de la sécurité des réseaux it F/H",
+      "company": "Direct Emploi",
+      "location": "1er-Arrondissement, Lyon",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Rhône",
+      "city": "1er-Arrondissement",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Réseaux / Cybersécurité"
+      ],
+      "required_skills": [
+        "Web Application Firewall",
+        "équilibrage de charges locales et distantes"
+      ],
+      "responsibilities": [
+        "Contribuer au développement et à la mise en place de solutions de sécurité appelés Web Application Firewall",
+        "Mettre en œuvre des solutions d'automatisation des ressources développées",
+        "Évoluer dans un contexte de travail en équipe en mode Agile (type Scrum)"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Web Application Firewall",
+        "équilibrage de charges locales et distantes"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5979884622?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T18:13:42Z",
+      "id": "adz_5979884622",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieur DevOPS & IA - Migration de chaines CI/CD - F/H",
+      "company": "Thales",
+      "location": "Gennevilliers, Nanterre",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "city": "Gennevilliers",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Data / IA",
+        "DevOps / Cloud / Systèmes"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5979876415?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T18:06:37Z",
+      "id": "adz_5979876415",
+      "source": "adzuna",
+      "title": "Stage - Support informatique industrielle (H/F)",
+      "company": "Schmidt Groupe",
+      "location": "Marckolsheim, Sélestat-Erstein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "city": "Marckolsheim",
       "offer_types": [
         "Stage"
       ],
@@ -221,83 +1110,24 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5967021926?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-15T18:04:09Z",
-      "id": "adz_5967021926",
+      "url": "https://www.adzuna.fr/details/5979862613?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T17:51:23Z",
+      "id": "adz_5979862613",
       "source": "adzuna",
-      "title": "STAGE 2027- Stage Développeur Logiciel & IA (H/F)",
-      "company": "Airbus",
-      "location": "Paris, Ile-de-France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Paris",
-      "city": "Paris",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement",
-        "Data / IA"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5967021613?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-15T18:03:13Z",
-      "id": "adz_5967021613",
-      "source": "adzuna",
-      "title": "Stage – Ingénieur Intelligence artificielle Safety et contrôle des Défaillances spatiales – (H/F)",
-      "company": "Thales",
-      "location": "Cannes, Grasse",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": "Cannes",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5966995150?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-15T17:31:40Z",
-      "id": "adz_5966995150",
-      "source": "adzuna",
-      "title": "Gestionnaire finances*SG/SIR/CE/FIN",
-      "company": "Choisir le Service Public",
-      "location": "Colombier-Saugnieu, Genas",
+      "title": "Développeur(se) Java F/H",
+      "company": "CGI",
+      "location": "Lyon, Rhône",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
       "region": "Auvergne-Rhône-Alpes",
       "department": "Rhône",
-      "city": "Colombier-Saugnieu",
+      "city": "Lyon",
       "offer_types": [
         "Non précisé"
       ],
       "job_families": [
-        "Hors informatique"
+        "Développement"
       ],
       "required_skills": [],
       "responsibilities": [],
@@ -309,54 +1139,61 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5966413333?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-15T04:00:01Z",
-      "id": "adz_5966413333",
+      "url": "https://www.adzuna.fr/details/5979862606?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T17:51:23Z",
+      "id": "adz_5979862606",
       "source": "adzuna",
-      "title": "Technicien d'exploitation (F/H) (Intérim)",
-      "company": "Actual Talent Nantes IT",
-      "location": "Maine-et-Loire, Pays de la Loire",
+      "title": "STAGE- Ingénieure / Ingénieur Informatique embarqué - Domaine Spatial",
+      "company": "ArianeGroup",
+      "location": "Les-Mureaux, Mantes-la-Jolie",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
-      "region": "Pays de la Loire",
-      "department": "Maine-et-Loire",
-      "city": null,
-      "offer_types": [
-        "CDD"
-      ],
-      "job_families": [
-        "Support / Technicien"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5966090560?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T17:53:37Z",
-      "id": "adz_5966090560",
-      "source": "adzuna",
-      "title": "Stage : Ingénieur électronique informatique F/M",
-      "company": "Thales",
-      "location": " Gémenos, La Ciotat",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Bouches-du-Rhône",
-      "city": "Gémenos",
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "city": "Les-Mureaux",
       "offer_types": [
         "Stage"
       ],
       "job_families": [
         "Informatique industrielle / Embarqué"
       ],
+      "required_skills": [
+        "ADA"
+      ],
+      "responsibilities": [
+        "Comprendre les fonctionnalités et résultats produits par les deux suites d'outils d'analyses statiques et dynamiques du code source.",
+        "Identifier leur complémentarité et les possibilités de couplage"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "ADA"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5979862567?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T17:51:21Z",
+      "id": "adz_5979862567",
+      "source": "adzuna",
+      "title": "Stage - Ingénieur Informatique / Gestion de projet F/H",
+      "company": "Framatome",
+      "location": "France",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": null,
+      "department": null,
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Gestion de projet / Business"
+      ],
       "required_skills": [],
       "responsibilities": [],
       "experience_required": null,
@@ -367,40 +1204,9 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5966071446?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T17:33:50Z",
-      "id": "adz_5966071446",
-      "source": "adzuna",
-      "title": "Stage Outil de conception génératif pour le renfort métallique (F/H) – Clermont-Fd",
-      "company": "Michelin",
-      "location": "Clermont-Ferrand, Puy-de-Dôme",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Auvergne-Rhône-Alpes",
-      "department": "Puy-de-Dôme",
-      "city": "Clermont-Ferrand",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Hors informatique"
-      ],
-      "required_skills": [],
-      "responsibilities": [
-        "Création d’un outil de conception génératif permettant de dimensionner et de trier des solutions de renforcement pour le domaine du renfort métallique"
-      ],
-      "experience_required": "BAC5 dans le domaine",
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965499517?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:40:16Z",
-      "id": "adz_5965499517",
+      "url": "https://www.adzuna.fr/details/5979857351?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T17:47:08Z",
+      "id": "adz_5979857351",
       "source": "adzuna",
       "title": "STAGE - Automatisation du déploiement logiciel sur moyens d'essais - F/H",
       "company": "THALES",
@@ -429,563 +1235,112 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5965499347?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:40:15Z",
-      "id": "adz_5965499347",
+      "url": "https://www.adzuna.fr/details/5979799068?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T16:18:53Z",
+      "id": "adz_5979799068",
       "source": "adzuna",
-      "title": "Stage – Ingénieur Développeur de Solutions Numériques Web Full Stack pour la digitalisation des activités industrielles – (H/F)",
-      "company": "THALES",
-      "location": "Cannes, Grasse",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": "Cannes",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965497501?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:39:56Z",
-      "id": "adz_5965497501",
-      "source": "adzuna",
-      "title": "Stage - Développeur d'outils informatiques et numériques F/H",
-      "company": "RTE - Réseau de transport d'électricité",
-      "location": "Marseille, Bouches-du-Rhône",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Bouches-du-Rhône",
-      "city": "Marseille",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965491854?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:38:13Z",
-      "id": "adz_5965491854",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Validation Vérification et Intégration d'un système industriel critique - H/F",
-      "company": "THALES",
-      "location": "Bordeaux, Gironde",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": "Bordeaux",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Informatique industrielle / Embarqué",
-        "Test / Qualité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965491107?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:38:08Z",
-      "id": "adz_5965491107",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur informatique industrielle Environnement essais -F/H",
-      "company": "THALES",
-      "location": "Toulouse, Haute-Garonne",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Occitanie",
-      "department": "Haute-Garonne",
-      "city": "Toulouse",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Informatique industrielle / Embarqué"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965486157?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:36:45Z",
-      "id": "adz_5965486157",
-      "source": "adzuna",
-      "title": "STAGE - Analyse intelligente et détection d'incohérences dans des données hétérogènes - F / H",
-      "company": "THALES",
-      "location": "Vélizy-Villacoublay, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Vélizy-Villacoublay",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965486197?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:36:45Z",
-      "id": "adz_5965486197",
-      "source": "adzuna",
-      "title": "STAGE - Développement d'outils d'automatisation et d'optimisation des processus de développement - F / H",
-      "company": "THALES",
-      "location": "Vélizy-Villacoublay, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Vélizy-Villacoublay",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965485620?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:36:42Z",
-      "id": "adz_5965485620",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieure / Ingénieur en Informatique Industrielle / Automatisme - Data Science et Data Management IA",
-      "company": "ArianeGroup",
-      "location": "Saint-Médard-en-Jalles, Bordeaux",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": "Saint-Médard-en-Jalles",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA",
-        "Informatique industrielle / Embarqué"
-      ],
-      "required_skills": [
-        "Informatique Industrielle",
-        "Automatisme",
-        "Data Science",
-        "Data Management IA"
-      ],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": [
-        "Informatique Industrielle",
-        "Automatisme",
-        "Data Science",
-        "Data Management IA"
-      ]
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965484714?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:36:36Z",
-      "id": "adz_5965484714",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur analyste Data Science - H/F",
-      "company": "THALES",
-      "location": "Bordeaux, Gironde",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": "Bordeaux",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965483232?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:36:28Z",
-      "id": "adz_5965483232",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur informatique industrielle - H/F",
-      "company": "THALES",
-      "location": "Bordeaux, Gironde",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": "Bordeaux",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Informatique industrielle / Embarqué"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965479254?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:35:59Z",
-      "id": "adz_5965479254",
-      "source": "adzuna",
-      "title": "STAGE - Serveur NAS et synchronisation des machines de test - F/H",
-      "company": "THALES",
-      "location": "Rouen, Seine-Maritime",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Normandie",
-      "department": "Seine-Maritime",
-      "city": "Rouen",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "DevOps / Cloud / Systèmes",
-        "Test / Qualité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965479085?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:35:58Z",
-      "id": "adz_5965479085",
-      "source": "adzuna",
-      "title": "Stage Ingénieur Développement, Automatisation outils informatiques – (H/F)",
-      "company": "THALES",
-      "location": "Cannes, Grasse",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": "Cannes",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965471231?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:33:51Z",
-      "id": "adz_5965471231",
-      "source": "adzuna",
-      "title": "STAGE - Automatisation des tests applicatifs par l'IA - F/H",
-      "company": "THALES",
-      "location": "Vélizy-Villacoublay, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Vélizy-Villacoublay",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA",
-        "Test / Qualité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965469620?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:33:39Z",
-      "id": "adz_5965469620",
-      "source": "adzuna",
-      "title": "Stage – Ingénieur Informatique – Conception et déploiement d’un système informatique pour observation de satellites (H/F)",
-      "company": "THALES",
-      "location": "Cannes, Grasse",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": "Cannes",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "DevOps / Cloud / Systèmes"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965469660?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:33:39Z",
-      "id": "adz_5965469660",
-      "source": "adzuna",
-      "title": "Stage - Ingénieur DevOps/Cloud - F/H",
-      "company": "THALES",
-      "location": "Grasse, Alpes-Maritimes",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": "Grasse",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "DevOps / Cloud / Systèmes"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965469062?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:33:30Z",
-      "id": "adz_5965469062",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur IA & Automatisation stratégie de tests logiciels - F/H",
-      "company": "THALES",
-      "location": "Gennevilliers, Nanterre",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Hauts-de-Seine",
-      "city": "Gennevilliers",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement",
-        "Data / IA",
-        "Test / Qualité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965468603?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:33:25Z",
-      "id": "adz_5965468603",
-      "source": "adzuna",
-      "title": "STAGE - Chef de Projet Business Intelligence (H/F)",
-      "company": "THALES",
-      "location": "Élancourt, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Élancourt",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA",
-        "Gestion de projet / Business"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965468576?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:33:25Z",
-      "id": "adz_5965468576",
-      "source": "adzuna",
-      "title": "STAGE - Project Manager Artificial Intelligence Ops (AIOps) – H/F",
-      "company": "THALES",
-      "location": "Élancourt, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Élancourt",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA",
-        "Gestion de projet / Business"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965468296?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:33:22Z",
-      "id": "adz_5965468296",
-      "source": "adzuna",
-      "title": "Stage - Ingénieur Informatique, Conception et Développement Web des Interfaces web de contrôle de satellites – (H/F)",
-      "company": "THALES",
-      "location": "Cannes, Grasse",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": "Cannes",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965468261?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:33:21Z",
-      "id": "adz_5965468261",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Réseaux - Outil de génération de flux IP haut débit - F/H",
-      "company": "THALES",
-      "location": "Cholet, Maine-et-Loire",
+      "title": "STAGE - Ingénieur DevOps - Conteneurisation, autom H/F (Stage)",
+      "company": "THALES SA",
+      "location": "Cholet 1er Canton, Cholet",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
       "region": "Pays de la Loire",
       "department": "Maine-et-Loire",
-      "city": "Cholet",
+      "city": "Cholet 1er Canton",
       "offer_types": [
         "Stage"
       ],
       "job_families": [
+        "DevOps / Cloud / Systèmes"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5979799078?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T16:18:53Z",
+      "id": "adz_5979799078",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieur IA et Performance Opérationnelle H/F (Stage)",
+      "company": "THALES SA",
+      "location": "Cholet 1er Canton, Cholet",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "city": "Cholet 1er Canton",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Data / IA"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5979799079?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T16:18:53Z",
+      "id": "adz_5979799079",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieur IA Générative et Développement L H/F (Stage)",
+      "company": "THALES SA",
+      "location": "Cholet 1er Canton, Cholet",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Pays de la Loire",
+      "department": "Maine-et-Loire",
+      "city": "Cholet 1er Canton",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement",
+        "Data / IA"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5979410324?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T11:12:33Z",
+      "id": "adz_5979410324",
+      "source": "adzuna",
+      "title": "Stage : Stage - Développeur(se) Front-end React.js - Cybersécurité - Toulouse",
+      "company": "Sopra-Steria",
+      "location": "Toulouse 13e Canton, Toulouse",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "city": "Toulouse 13e Canton",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement",
         "Réseaux / Cybersécurité"
       ],
       "required_skills": [],
@@ -998,167 +1353,19 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5965468168?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:33:21Z",
-      "id": "adz_5965468168",
+      "url": "https://www.adzuna.fr/details/5979341488?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T09:37:43Z",
+      "id": "adz_5979341488",
       "source": "adzuna",
-      "title": "STAGE - Ingénieur DevOPS & IA - Migration de chaines CI/CD - F/H",
-      "company": "THALES",
-      "location": "Gennevilliers, Nanterre",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Hauts-de-Seine",
-      "city": "Gennevilliers",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA",
-        "DevOps / Cloud / Systèmes"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965466466?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:32:59Z",
-      "id": "adz_5965466466",
-      "source": "adzuna",
-      "title": "Stage – Ingénieur Fiabilité Système et Logiciel – H/F",
-      "company": "THALES",
-      "location": "Cannes, Grasse",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": "Cannes",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement",
-        "Test / Qualité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965465978?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:32:54Z",
-      "id": "adz_5965465978",
-      "source": "adzuna",
-      "title": "STAGE - Réalisation d'un Serious Games dans le domaine de l'architecure logicielle - F/H",
-      "company": "THALES",
-      "location": "Élancourt, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Élancourt",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965465736?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:32:52Z",
-      "id": "adz_5965465736",
-      "source": "adzuna",
-      "title": "STAGE - Outil d’analyse des performances opérationnelles des systèmes anti-aérien - F/H",
-      "company": "THALES",
-      "location": "L'Haÿ-les-Roses, Val-de-Marne",
+      "title": "Data Analyst (F/H) - Stage (Entreprise handi-accueillante - RQTH)",
+      "company": "AXA",
+      "location": "Fontenay-sous-Bois, Nogent-sur-Marne",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
       "region": "Île-de-France",
       "department": "Val-de-Marne",
-      "city": "L'Haÿ-les-Roses",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Autre (informatique)"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965465527?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:32:50Z",
-      "id": "adz_5965465527",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur IA agentique et embarquée : cas d'application des modèles \"System One\" / \"Jev\" - F/H",
-      "company": "THALES",
-      "location": "Bordeaux, Gironde",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": "Bordeaux",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA",
-        "Informatique industrielle / Embarqué"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965458771?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:28:33Z",
-      "id": "adz_5965458771",
-      "source": "adzuna",
-      "title": "STAGE - Navigation Automatique aidée par la vision - F/H",
-      "company": "Thales",
-      "location": "Élancourt, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Élancourt",
+      "city": "Fontenay-sous-Bois",
       "offer_types": [
         "Stage"
       ],
@@ -1175,19 +1382,52 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5965458800?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:28:33Z",
-      "id": "adz_5965458800",
+      "url": "https://www.adzuna.fr/details/5979245296?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T08:17:07Z",
+      "id": "adz_5979245296",
       "source": "adzuna",
-      "title": "Stage – Ingénieur Amélioration d’une plateforme d’animation d’un réseau de partenaires – (H/F)",
-      "company": "Thales",
-      "location": "Grasse, Alpes-Maritimes",
+      "title": "Technicien informatique (itinérant & support) H/F",
+      "company": "Crisalid",
+      "location": "Lognes, Torcy",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": "Grasse",
+      "region": "Île-de-France",
+      "department": "Seine-et-Marne",
+      "city": "Lognes",
+      "offer_types": [
+        "Non précisé"
+      ],
+      "job_families": [
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Préparation, Configuration, Installation à distance ou sur site client",
+        "Mise en service des nouveaux systèmes d'encaissement et matériel de métrologie",
+        "Maintenance"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5979058346?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T05:18:54Z",
+      "id": "adz_5979058346",
+      "source": "adzuna",
+      "title": "Stage – Bac 5 – Ingénieure/Ingénieur Maintenance F/H",
+      "company": "EDF",
+      "location": "Braud-et-Saint-Louis, L'Estuaire",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Nouvelle-Aquitaine",
+      "department": "Gironde",
+      "city": "Braud-et-Saint-Louis",
       "offer_types": [
         "Stage"
       ],
@@ -1204,9 +1444,1314 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5965458711?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:28:32Z",
-      "id": "adz_5965458711",
+      "url": "https://www.adzuna.fr/details/5978992098?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T04:19:10Z",
+      "id": "adz_5978992098",
+      "source": "adzuna",
+      "title": "Stage protection des données personnelles F/H",
+      "company": "Forums Talents Handicap",
+      "location": "Val-de-Marne, Ile-de-France",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Val-de-Marne",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Assister la direction Direction Protection des données du Groupe FNAC DARTY en participant aux actions du programme de mise en conformité au Règlement européen relatif à la protection des données personnelles (RGDP) et au Règlement européen relatif à l’Intelligence Artificielle (AI ACT)",
+        "Conseiller les opérationnels des différentes entités du Groupe FNAC DARTY sur les problématiques liées au droit des données p"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978991876?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T04:19:08Z",
+      "id": "adz_5978991876",
+      "source": "adzuna",
+      "title": "Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Logiciel de conception de Réseau L16 - Défense & Sécurité - Aix en Provence",
+      "company": "Forums Talents Handicap",
+      "location": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement",
+        "Réseaux / Cybersécurité"
+      ],
+      "required_skills": [
+        "C++"
+      ],
+      "responsibilities": [
+        "mise à jour continue de nos prod…"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "C++"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978991899?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T04:19:08Z",
+      "id": "adz_5978991899",
+      "source": "adzuna",
+      "title": "Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Logiciel d’extraction de trames LDT - Défense & Sécurité - Aix en Provence",
+      "company": "Forums Talents Handicap",
+      "location": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978991886?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T04:19:08Z",
+      "id": "adz_5978991886",
+      "source": "adzuna",
+      "title": "Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Passerelle d'interconnexion de simulateurs - Défense & Sécurité - Aix en Provence",
+      "company": "Forums Talents Handicap",
+      "location": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Bouches-du-Rhône",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement"
+      ],
+      "required_skills": [
+        "C++"
+      ],
+      "responsibilities": [
+        "Mise à jour continue des produits et solutions dans le domaine des Liaisons de Données Tactiques (LDT)"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "C++"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978991455?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T04:19:05Z",
+      "id": "adz_5978991455",
+      "source": "adzuna",
+      "title": "Stage - Développeur(se) Front-end React.js - Cybersécurité - Toulouse",
+      "company": "Forums Talents Handicap",
+      "location": "Haute-Garonne, Occitanie",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement",
+        "Réseaux / Cybersécurité"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Contribution to the design and development of web solutions",
+        "Working in a secure development environment",
+        "Collaboration with team members and mentor"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978991412?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T04:19:05Z",
+      "id": "adz_5978991412",
+      "source": "adzuna",
+      "title": "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
+      "company": "Forums Talents Handicap",
+      "location": "Alpes-Maritimes, Provence-Alpes-Côte d'Azur",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "DevOps / Cloud / Systèmes"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978991303?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T04:19:04Z",
+      "id": "adz_5978991303",
+      "source": "adzuna",
+      "title": "Stage - Business Analyst - Services Financiers - Nantes",
+      "company": "Forums Talents Handicap",
+      "location": "Loire-Atlantique, Pays de la Loire",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Gestion de projet / Business"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Recueil et analyse des besoins métiers",
+        "Participation à la rédaction des spécifications fonctionnelles",
+        "Contribution à la formalisation des processus et parcours utilisateur"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978991106?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T04:19:03Z",
+      "id": "adz_5978991106",
+      "source": "adzuna",
+      "title": "Stage - QA Engineer - Services Financiers - Paris",
+      "company": "Forums Talents Handicap",
+      "location": "Hauts-de-Seine, Ile-de-France",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Participer aux différentes activités de test et de validation de nos applications.",
+        "Analyser les besoins exprimés par le client afin de préparer la phase de test : identifier les conditions de test, modalités et techniques de test à utiliser.",
+        "Établir le plan de test et concevoir les cas de test"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978991045?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-26T04:19:02Z",
+      "id": "adz_5978991045",
+      "source": "adzuna",
+      "title": "Stage Développeur.se C# - Services Financiers - Strasbourg",
+      "company": "Forums Talents Handicap",
+      "location": "Bas-Rhin, Grand-Est",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978646423?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T18:04:07Z",
+      "id": "adz_5978646423",
+      "source": "adzuna",
+      "title": "Développeur(se) fullstack Java / Angular F/H",
+      "company": "CGI",
+      "location": "Lyon, Rhône",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Rhône",
+      "city": "Lyon",
+      "offer_types": [
+        "Non précisé"
+      ],
+      "job_families": [
+        "Développement"
+      ],
+      "required_skills": [
+        "front-end",
+        "back-end",
+        "fullstack"
+      ],
+      "responsibilities": [
+        "Responding to client challenges by proposing innovative solutions",
+        "Sharing knowledge and trends with peers",
+        "Developing (partial)"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "front-end",
+        "back-end",
+        "fullstack"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978642501?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T17:59:59Z",
+      "id": "adz_5978642501",
+      "source": "adzuna",
+      "title": "Stage - Fabrication/Mesure de Jonctions Josephson SFQ H/F",
+      "company": "CEA",
+      "location": "Grenoble, Isère",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "city": "Grenoble",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978640872?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T17:57:31Z",
+      "id": "adz_5978640872",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieure / Ingénieur en Informatique et Data appliqué à la Maintenance Prédictive",
+      "company": "ArianeGroup",
+      "location": "France",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": null,
+      "department": null,
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Data / IA"
+      ],
+      "required_skills": [
+        "Grafana"
+      ],
+      "responsibilities": [
+        "Création d'algorithmes de machine learning",
+        "développement de code pour la détection d'anomalies de machine",
+        "Gestion de bases de données",
+        "Création de dashboards via l'outil Grafana"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "Grafana"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978639232?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T17:55:30Z",
+      "id": "adz_5978639232",
+      "source": "adzuna",
+      "title": "Stage - Ingénieur calculs CFD (Star-CCM) - Modélisation CFD d'un excitateur mécanique F/H",
+      "company": "Framatome",
+      "location": "France",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": null,
+      "department": null,
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978636985?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T17:52:39Z",
+      "id": "adz_5978636985",
+      "source": "adzuna",
+      "title": "Stage protection des données personnelles F/H",
+      "company": "Fnac Darty",
+      "location": "Ivry-sur-Seine, Créteil",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Val-de-Marne",
+      "city": "Ivry-sur-Seine",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978634214?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T17:49:30Z",
+      "id": "adz_5978634214",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieur Développement Logiciel - IA Conversationnelle pour analyse de données - F/H",
+      "company": "Thales",
+      "location": "France",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": null,
+      "department": null,
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement",
+        "Data / IA"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978627192?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T17:42:00Z",
+      "id": "adz_5978627192",
+      "source": "adzuna",
+      "title": "Stage - Développeur full stack H/F",
+      "company": "Actia",
+      "location": "France",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": null,
+      "department": null,
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978622379?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T17:37:26Z",
+      "id": "adz_5978622379",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieure / Ingénieur informatique",
+      "company": "ArianeGroup",
+      "location": "Vernon, Evreux",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Normandie",
+      "department": "Eure",
+      "city": "Vernon",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Autre (informatique)"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "développer des procédures de vérifications / étalonnages",
+        "étalonnage et vérification des moyens de mesures utilisés en production (grandeurs électrique / débit)",
+        "assurer la conformité et la qualité des produits spatiaux"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978620919?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T17:35:23Z",
+      "id": "adz_5978620919",
+      "source": "adzuna",
+      "title": "Stage protection des données personnelles F/H",
+      "company": "Fnac Darty",
+      "location": "Ivry-sur-Seine, Créteil",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Val-de-Marne",
+      "city": "Ivry-sur-Seine",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978334903?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T14:13:38Z",
+      "id": "adz_5978334903",
+      "source": "adzuna",
+      "title": "Technicien support applicatif (F/H)",
+      "company": "Actual Talent Nantes IT",
+      "location": "Ancenis-Saint-Géréon, Loire-Atlantique",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Paysde-la-Loire",
+      "department": "Loire-Atlantique",
+      "city": "Ancenis-Saint-Géréon",
+      "offer_types": [
+        "Non précisé"
+      ],
+      "job_families": [
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Installer et mettre à jour les logiciels utilisés par les équipes R&D",
+        "Documenter les installations et mises à jour",
+        "Veiller au respect des règles d'accès, de réseau et de serveurs, en coordination avec les …"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978208054?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T11:15:10Z",
+      "id": "adz_5978208054",
+      "source": "adzuna",
+      "title": "Stage : Stage ALM (F/H)",
+      "company": "Groupe BPCE",
+      "location": "Rhône, Auvergne-Rhône-Alpes",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Rhône",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978207663?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T11:15:00Z",
+      "id": "adz_5978207663",
+      "source": "adzuna",
+      "title": "Stage : Stage - Fabrication/Mesure de Jonctions Josephson SFQ H/F",
+      "company": "CEA",
+      "location": "Isère, Auvergne-Rhône-Alpes",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978207191?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T11:14:51Z",
+      "id": "adz_5978207191",
+      "source": "adzuna",
+      "title": "Stage : Data Analyst (F/H) - Stage",
+      "company": "AXA",
+      "location": "Fontenay-sous-Bois, Nogent-sur-Marne",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Val-de-Marne",
+      "city": "Fontenay-sous-Bois",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Data / IA"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Assurer l'accessibilité à des données fiabilisées et de qualité aux collaborateurs de la direction Épargne Retraite Entreprise"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978178283?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T10:45:59Z",
+      "id": "adz_5978178283",
+      "source": "adzuna",
+      "title": "Technicien Support Informatique F/H",
+      "company": "Schneider Electric",
+      "location": "Nantes, Loire-Atlantique",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "city": "Nantes",
+      "offer_types": [
+        "CDI"
+      ],
+      "job_families": [
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "renforcer le support informatique de nos sites en Ile-et-Vilaine",
+        "intervenir sur un périmètre industriel en transformation"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978178272?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T10:45:59Z",
+      "id": "adz_5978178272",
+      "source": "adzuna",
+      "title": "Technicien Support Informatique F/H",
+      "company": "Schneider Electric",
+      "location": "Châteaubourg, Rennes",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "city": "Châteaubourg",
+      "offer_types": [
+        "CDI"
+      ],
+      "job_families": [
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5978178282?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T10:45:59Z",
+      "id": "adz_5978178282",
+      "source": "adzuna",
+      "title": "Technicien Support Informatique F/H",
+      "company": "Schneider Electric",
+      "location": "Chartres-de-Bretagne, Bruz",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Bretagne",
+      "department": "Ille-et-Vilaine",
+      "city": "Chartres-de-Bretagne",
+      "offer_types": [
+        "CDI"
+      ],
+      "job_families": [
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5977991833?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T07:53:44Z",
+      "id": "adz_5977991833",
+      "source": "adzuna",
+      "title": "Stage - Support informatique industrielle (H/F)",
+      "company": "SCHMIDT GROUPE",
+      "location": "Sélestat, Sélestat-Erstein",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Grand Est",
+      "department": "Bas-Rhin",
+      "city": "Sélestat",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Informatique industrielle / Embarqué",
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5977707489?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-25T03:35:22Z",
+      "id": "adz_5977707489",
+      "source": "adzuna",
+      "title": "Stage protection des données personnelles F/H",
+      "company": "Fnac Darty - Siège",
+      "location": "Ivry-sur-Seine, Créteil",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Val-de-Marne",
+      "city": "Ivry-sur-Seine",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5977273757?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-24T16:15:08Z",
+      "id": "adz_5977273757",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieur Développement Logiciel - IA Conv H/F (Stage)",
+      "company": "THALES SA",
+      "location": "Haute-Garonne, Occitanie",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Occitanie",
+      "department": "Haute-Garonne",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement",
+        "Data / IA"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5977148770?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-24T14:15:22Z",
+      "id": "adz_5977148770",
+      "source": "adzuna",
+      "title": "Stage protection des données personnelles F/H",
+      "company": "FNAC DARTY PARTICIPATIONS ET SERVICES",
+      "location": "Val-de-Marne, Ile-de-France",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Val-de-Marne",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Assister la direction Direction Protection des données du Groupe FNAC DARTY"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5977140263?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-24T14:13:33Z",
+      "id": "adz_5977140263",
+      "source": "adzuna",
+      "title": "Stage Technicien(e) Digitalisation industrielle H/F",
+      "company": "Chantiers de l'Atlantique",
+      "location": "Montoir-de-Bretagne, Saint-Nazaire",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Pays de la Loire",
+      "department": "Loire-Atlantique",
+      "city": "Montoir-de-Bretagne",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Informatique industrielle / Embarqué",
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Accompagner les équipes dans l'utilisation de ces outils informatiques, dans une démarche de digitalisation"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5977009833?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-24T11:11:31Z",
+      "id": "adz_5977009833",
+      "source": "adzuna",
+      "title": "Stage : Stage ingénieur - informatique industrielle F/H (2026-183452)",
+      "company": "Enedis",
+      "location": "La Défense, Courbevoie",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "city": "La Défense",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Informatique industrielle / Embarqué"
+      ],
+      "required_skills": [
+        "IEC 61850"
+      ],
+      "responsibilities": [
+        "S'approprier le contenu des normes IEC 61850 dédiées à la configuration et du processus de configuration actuel des postes sources du réseau électrique"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "IEC 61850"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5976383547?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-23T20:27:39Z",
+      "id": "adz_5976383547",
+      "source": "adzuna",
+      "title": "STAGE - Assistant-e support informatique (H/F)",
+      "company": "Plenitude Arena",
+      "location": "Hauts-de-Seine, Ile-de-France",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "city": null,
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/land/ad/5975993741?se=qKcAtfbs8RGCVKvD_uTuqg&utm_medium=api&utm_source=7d6ca879&v=863235DEA426B05C6F7F93C1C912DCF5E8019D6B",
+      "date_posted": "2026-11-23T12:16:41Z",
+      "id": "adz_5975993741",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieur Développement Logiciel - F/H (Stage)",
+      "company": "THALES SA",
+      "location": "Châtellerault-Nord, Châtellerault",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Nouvelle-Aquitaine",
+      "department": "Vienne",
+      "city": "Châtellerault-Nord",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5975735467?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-23T05:06:12Z",
+      "id": "adz_5975735467",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieur informatique - Architecture de Solutions - Energie (F/H)",
+      "company": "3ds",
+      "location": "Vélizy-Villacoublay, Versailles",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "city": "Vélizy-Villacoublay",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Autre (informatique)"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5975271630?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-22T18:11:45Z",
+      "id": "adz_5975271630",
+      "source": "adzuna",
+      "title": "Stage – Ingénieur Fiabilité Système et Logiciel – H/F",
+      "company": "Thales",
+      "location": "Cannes, Grasse",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "city": "Cannes",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement",
+        "Test / Qualité"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5974795474?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-22T08:02:08Z",
+      "id": "adz_5974795474",
+      "source": "adzuna",
+      "title": "Stage (Bac3/5) Informatique Industrielle - Dveloppement d'une Solution de Monitoring de Systmes Logiciels Industriels (Rf R0000402614 - 16-2026)",
+      "company": "Caterpillar, Inc.",
+      "location": "Grenoble, Isère",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Isère",
+      "city": "Grenoble",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement",
+        "Informatique industrielle / Embarqué"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5974214682?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-21T16:09:52Z",
+      "id": "adz_5974214682",
+      "source": "adzuna",
+      "title": "Technicien informatique proximité n1/n2 (F/H) (Intérim)",
+      "company": "Actual Talent Nantes IT",
+      "location": "Gidy, Meung-sur-Loire",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Centre",
+      "department": "Loiret",
+      "city": "Gidy",
+      "offer_types": [
+        "CDD"
+      ],
+      "job_families": [
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5973940826?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-21T11:11:14Z",
+      "id": "adz_5973940826",
+      "source": "adzuna",
+      "title": "Stage : Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
+      "company": "Sopra-Steria",
+      "location": "Antibes-Biot, Grasse",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Provence-Alpes-Côte d'Azur",
+      "department": "Alpes-Maritimes",
+      "city": "Antibes-Biot",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "DevOps / Cloud / Systèmes"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5973497611?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-21T05:08:10Z",
+      "id": "adz_5973497611",
+      "source": "adzuna",
+      "title": "Analyste IT Commando Fixed Income",
+      "company": "Crédit Agricole CIB",
+      "location": "Montrouge, Antony",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "city": "Montrouge",
+      "offer_types": [
+        "Non précisé"
+      ],
+      "job_families": [
+        "Gestion de projet / Business"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5973495961?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-21T05:06:04Z",
+      "id": "adz_5973495961",
+      "source": "adzuna",
+      "title": "STAGE - Ingénieur.e Développement - Amélioration d'agent IA (F/H)",
+      "company": "3ds",
+      "location": "Vélizy-Villacoublay, Versailles",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Yvelines",
+      "city": "Vélizy-Villacoublay",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Développement",
+        "Data / IA"
+      ],
+      "required_skills": [
+        "IA agentique"
+      ],
+      "responsibilities": [
+        "Conception d'outils innovants pour les développeurs et les professionnels de santé",
+        "Accélération de la création d'applications médicales en utilisant l'IA agentique et le framework interne"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": [
+        "IA agentique"
+      ]
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5973446539?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-21T04:26:47Z",
+      "id": "adz_5973446539",
+      "source": "adzuna",
+      "title": "Stage 2 mois – Assistant(e) Showroom / Merchandising H/F",
+      "company": "Intersport",
+      "location": "Longjumeau, Palaiseau",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Essonne",
+      "city": "Longjumeau",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5972373598?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-20T05:04:42Z",
+      "id": "adz_5972373598",
+      "source": "adzuna",
+      "title": "Stage - Juriste (F/H) - MEDIA-PARTICIPATIONS Pluriad",
+      "company": "MEDIA PARTICIPATIONS",
+      "location": "19ème Arrondissement, Paris",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Paris",
+      "city": "19ème Arrondissement",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Hors informatique"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5971846639?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-19T17:39:18Z",
+      "id": "adz_5971846639",
       "source": "adzuna",
       "title": "STAGE - Ingénieur DevOps - Conteneurisation, automatisation des tests Docker et CI-CD - F/H",
       "company": "Thales",
@@ -1234,19 +2779,48 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5965457994?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:28:28Z",
-      "id": "adz_5965457994",
+      "url": "https://www.adzuna.fr/details/5971840939?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-19T17:34:52Z",
+      "id": "adz_5971840939",
       "source": "adzuna",
-      "title": "STAGE – Informatique / Gestion de stock– F/H",
-      "company": "Thales",
-      "location": "Toulouse, Haute-Garonne",
+      "title": "Technicien informatique - Stage",
+      "company": "Vulcania",
+      "location": "Pontgibaud, Riom",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
-      "region": "Occitanie",
-      "department": "Haute-Garonne",
-      "city": "Toulouse",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Puy-de-Dôme",
+      "city": "Pontgibaud",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Support / Technicien"
+      ],
+      "required_skills": [],
+      "responsibilities": [],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5971242287?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-19T08:23:36Z",
+      "id": "adz_5971242287",
+      "source": "adzuna",
+      "title": "Stage en informatique H/F (92)",
+      "company": "AKTISEA",
+      "location": "Suresnes, Nanterre",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Île-de-France",
+      "department": "Hauts-de-Seine",
+      "city": "Suresnes",
       "offer_types": [
         "Stage"
       ],
@@ -1254,7 +2828,10 @@
         "Autre (informatique)"
       ],
       "required_skills": [],
-      "responsibilities": [],
+      "responsibilities": [
+        "accompagner les entreprises dans leurs démarches inclusives",
+        "recruter des candidats Bénéficiaires de l'Obligation d'Emploi des Travailleurs Handicapés (BOETH)"
+      ],
       "experience_required": null,
       "compensation_mentioned": null,
       "score": 0.0,
@@ -1263,49 +2840,19 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5965457752?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:28:26Z",
-      "id": "adz_5965457752",
+      "url": "https://www.adzuna.fr/details/5970909771?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-19T02:21:58Z",
+      "id": "adz_5970909771",
       "source": "adzuna",
-      "title": "STAGE - Ingénieur IA Générative et Agents Intelligents pour l'Ingénierie Logicielle - F/H",
-      "company": "Thales",
-      "location": "Bordeaux, Gironde",
+      "title": "Stage - Ingénieur Automaticien (F/M/X) à Lyon (69)",
+      "company": "Saur Europe",
+      "location": "Lyon, Rhône",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": "Bordeaux",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement",
-        "Data / IA"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965438422?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:24:13Z",
-      "id": "adz_5965438422",
-      "source": "adzuna",
-      "title": "Stage Ingénieur(e) Informatique Industrielle - Application FAO H/F",
-      "company": "Chantiers de l'Atlantique",
-      "location": "Saint-Nazaire, Loire-Atlantique",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Pays de la Loire",
-      "department": "Loire-Atlantique",
-      "city": "Saint-Nazaire",
+      "region": "Auvergne-Rhône-Alpes",
+      "department": "Rhône",
+      "city": "Lyon",
       "offer_types": [
         "Stage"
       ],
@@ -1313,11 +2860,7 @@
         "Informatique industrielle / Embarqué"
       ],
       "required_skills": [],
-      "responsibilities": [
-        "Optimiser la disposition des pièces métalliques dans les tôles afin de limiter la consommation de matière première",
-        "Générer les fichiers nécessaires au pilotage des robots de production",
-        "Migrer l'application vers une nouvelle plateforme"
-      ],
+      "responsibilities": [],
       "experience_required": null,
       "compensation_mentioned": null,
       "score": 0.0,
@@ -1326,52 +2869,19 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5965426088?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T08:22:05Z",
-      "id": "adz_5965426088",
+      "url": "https://www.adzuna.fr/details/5970565852?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-18T18:05:23Z",
+      "id": "adz_5970565852",
       "source": "adzuna",
-      "title": "Stage Technicien(e) Digitalisation industrielle H/F",
-      "company": "Chantiers de l'Atlantique",
-      "location": "Saint-Nazaire, Loire-Atlantique",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Pays de la Loire",
-      "department": "Loire-Atlantique",
-      "city": "Saint-Nazaire",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Informatique industrielle / Embarqué",
-        "Support / Technicien"
-      ],
-      "required_skills": [],
-      "responsibilities": [
-        "Accompanied the teams in the use of computer tools",
-        "Contribute to a digitalization effort"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/land/ad/5965255955?se=YtWPF93h8RGoBo_phxaFfw&utm_medium=api&utm_source=7d6ca879&v=D3A58ED2E8746382B24158644549A3822F1AFD67",
-      "date_posted": "2026-11-14T05:46:35Z",
-      "id": "adz_5965255955",
-      "source": "adzuna",
-      "title": "Stage Outil de conception génératif pour le renfort métallique (F/H) – Clermont-Fd",
-      "company": "Michelin",
-      "location": "Puy-de-Dôme, Auvergne-Rhône-Alpes",
+      "title": "Stage Master 2 Physique Médicale - H/F",
+      "company": "Centre Hospitalier Universitaire de Grenoble",
+      "location": "Biviers, Meylan",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
       "region": "Auvergne-Rhône-Alpes",
-      "department": "Puy-de-Dôme",
-      "city": null,
+      "department": "Isère",
+      "city": "Biviers",
       "offer_types": [
         "Stage"
       ],
@@ -1380,7 +2890,7 @@
       ],
       "required_skills": [],
       "responsibilities": [],
-      "experience_required": null,
+      "experience_required": "Master 2 en physique médicale",
       "compensation_mentioned": null,
       "score": 0.0,
       "coverage": 0.0,
@@ -1388,77 +2898,18 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5965196961?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T05:02:30Z",
-      "id": "adz_5965196961",
+      "url": "https://www.adzuna.fr/details/5970561770?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-18T18:02:48Z",
+      "id": "adz_5970561770",
       "source": "adzuna",
-      "title": "Assistant(e) Green IT & Numérique Responsable H/F",
-      "company": "Crédit Agricole CIB",
-      "location": "Montrouge, Antony",
+      "title": "STAGE - Ingénieur Développement Logiciel - F/H",
+      "company": "Thales",
+      "location": "France",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
-      "region": "Île-de-France",
-      "department": "Hauts-de-Seine",
-      "city": "Montrouge",
-      "offer_types": [
-        "Non précisé"
-      ],
-      "job_families": [
-        "Autre (informatique)"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965160246?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T04:17:33Z",
-      "id": "adz_5965160246",
-      "source": "adzuna",
-      "title": "Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Logiciel de conception de Réseau L16 - Défense & Sécurité - Aix en Provence",
-      "company": "Forums Talents Handicap",
-      "location": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Bouches-du-Rhône",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement",
-        "Réseaux / Cybersécurité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965160273?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T04:17:33Z",
-      "id": "adz_5965160273",
-      "source": "adzuna",
-      "title": "Stage - Conception et développement d'une passerelle DDS-Web en C++ et d'une bibliothèque JavaScript associée - Défense & Sécurité - Aix en Provence",
-      "company": "Forums Talents Handicap",
-      "location": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Bouches-du-Rhône",
+      "region": null,
+      "department": null,
       "city": null,
       "offer_types": [
         "Stage"
@@ -1476,190 +2927,11 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5965160347?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T04:17:33Z",
-      "id": "adz_5965160347",
+      "url": "https://www.adzuna.fr/details/5970534223?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-18T17:44:28Z",
+      "id": "adz_5970534223",
       "source": "adzuna",
-      "title": "Stage - Business Analyst - Services Financiers - Nantes",
-      "company": "Forums Talents Handicap",
-      "location": "Loire-Atlantique, Pays de la Loire",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Pays de la Loire",
-      "department": "Loire-Atlantique",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Gestion de projet / Business"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965160348?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T04:17:33Z",
-      "id": "adz_5965160348",
-      "source": "adzuna",
-      "title": "Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Logiciel d’extraction de trames LDT - Défense & Sécurité - Aix en Provence",
-      "company": "Forums Talents Handicap",
-      "location": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Bouches-du-Rhône",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965160187?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T04:17:32Z",
-      "id": "adz_5965160187",
-      "source": "adzuna",
-      "title": "Stage - Ingénieur(e) d'étude développeur - Liaison de données tactiques - Passerelle d'interconnexion de simulateurs - Défense & Sécurité - Aix en Provence",
-      "company": "Forums Talents Handicap",
-      "location": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Bouches-du-Rhône",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965159935?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T04:17:28Z",
-      "id": "adz_5965159935",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Continuité d'Activité et Résilience SI (F/H)",
-      "company": "Forums Talents Handicap",
-      "location": "Vélizy-Villacoublay, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Vélizy-Villacoublay",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Réseaux / Cybersécurité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5965159054?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-14T04:17:23Z",
-      "id": "adz_5965159054",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Continuité d'Activité et Résilience SI (F/H)",
-      "company": "DASSAULT SYSTEMES",
-      "location": "Vélizy-Villacoublay, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Vélizy-Villacoublay",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Réseaux / Cybersécurité"
-      ],
-      "required_skills": [],
-      "responsibilities": [
-        "Participer à la mise en place et à la formalisation du dispositif de continuité d'activité des Systèmes d'Information",
-        "Accompagner les métiers et les équipes techniques dans la définition, la mise en œuvre et l'amélioration des dispositifs de résilience"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5964888556?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-13T19:55:35Z",
-      "id": "adz_5964888556",
-      "source": "adzuna",
-      "title": "Technicien support H/F (CDI)",
-      "company": "Free-Work",
-      "location": "Rhône, Auvergne-Rhône-Alpes",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Auvergne-Rhône-Alpes",
-      "department": "Rhône",
-      "city": null,
-      "offer_types": [
-        "CDI"
-      ],
-      "job_families": [
-        "Support / Technicien"
-      ],
-      "required_skills": [],
-      "responsibilities": [
-        "accompagner les utilisateurs au quotidien dans la résolution de leurs problématiques IT"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5964788597?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-13T18:04:56Z",
-      "id": "adz_5964788597",
-      "source": "adzuna",
-      "title": "Assistant(e) Green IT & Numérique Responsable H/F",
+      "title": "Analyste IT Commando Fixed Income",
       "company": "Crédit Agricole",
       "location": "France",
       "is_apprenticeship": false,
@@ -1672,161 +2944,6 @@
         "Non précisé"
       ],
       "job_families": [
-        "Autre (informatique)"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5964788165?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-13T18:04:31Z",
-      "id": "adz_5964788165",
-      "source": "adzuna",
-      "title": "Secrétaire pédagogique F/H",
-      "company": "Ap-Hp",
-      "location": "France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": null,
-      "department": null,
-      "city": null,
-      "offer_types": [
-        "Non précisé"
-      ],
-      "job_families": [
-        "Hors informatique"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5964349466?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-13T11:10:53Z",
-      "id": "adz_5964349466",
-      "source": "adzuna",
-      "title": "Stage : Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
-      "company": "Sopra-Steria",
-      "location": "Antibes-Biot, Grasse",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": "Antibes-Biot",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "DevOps / Cloud / Systèmes"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5964297991?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-13T10:04:55Z",
-      "id": "adz_5964297991",
-      "source": "adzuna",
-      "title": "Stage: Développement d'un outil de génération automatique de script LUA/ Fichier XML (F/H)",
-      "company": "HEMERIA",
-      "location": "Rangueuil, Toulouse",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Occitanie",
-      "department": "Haute-Garonne",
-      "city": "Rangueuil",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [
-        "LU",
-        "XML"
-      ],
-      "responsibilities": [
-        "développer un outil de génération automatique de script LU/Fichier XML"
-      ],
-      "experience_required": "no experience required",
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": [
-        "LU",
-        "XML"
-      ]
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5963869811?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-13T02:50:16Z",
-      "id": "adz_5963869811",
-      "source": "adzuna",
-      "title": "Ingénieur virtualisation de systèmes Informatique Industrielle – Stage - H/F",
-      "company": "ASSYSTEM",
-      "location": "Montigny-le-Bretonneux, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Montigny-le-Bretonneux",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "DevOps / Cloud / Systèmes",
-        "Informatique industrielle / Embarqué"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5963741837?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T23:49:10Z",
-      "id": "adz_5963741837",
-      "source": "adzuna",
-      "title": "STAGE - Chef de Projet Business Intelligence (H/F) (Stage)",
-      "company": "THALES SA",
-      "location": "Élancourt, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Élancourt",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA",
         "Gestion de projet / Business"
       ],
       "required_skills": [],
@@ -1839,11 +2956,11 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5963476927?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T18:00:00Z",
-      "id": "adz_5963476927",
+      "url": "https://www.adzuna.fr/details/5970519858?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-18T17:33:55Z",
+      "id": "adz_5970519858",
       "source": "adzuna",
-      "title": "Assistant(e) Green IT & Numérique Responsable H/F",
+      "title": "Analyste IT Commando Fixed Income",
       "company": "Crédit Agricole CIB",
       "location": "France",
       "is_apprenticeship": false,
@@ -1856,35 +2973,6 @@
         "Non précisé"
       ],
       "job_families": [
-        "Autre (informatique)"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5963475663?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T17:59:24Z",
-      "id": "adz_5963475663",
-      "source": "adzuna",
-      "title": "STAGE 2027 - Engineering Project Manager Officer (h/f)",
-      "company": "Airbus",
-      "location": "Paris, Ile-de-France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Paris",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
         "Gestion de projet / Business"
       ],
       "required_skills": [],
@@ -1897,341 +2985,29 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5962933830?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T11:51:29Z",
-      "id": "adz_5962933830",
+      "url": "https://www.adzuna.fr/details/5970391866?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-18T15:21:31Z",
+      "id": "adz_5970391866",
       "source": "adzuna",
-      "title": "STAGE - Ingénieur développement d'outils de d H/F (Stage)",
-      "company": "THALES SA",
-      "location": "Gironde, Nouvelle-Aquitaine",
+      "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+      "company": "MBDA",
+      "location": "Saint-Doulchard, Bourges",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": null,
+      "region": "Centre",
+      "department": "Cher",
+      "city": "Saint-Doulchard",
       "offer_types": [
         "Stage"
       ],
       "job_families": [
-        "Développement"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5962933787?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T11:51:28Z",
-      "id": "adz_5962933787",
-      "source": "adzuna",
-      "title": "STAGE - Technicien informatique industrielle - F/H (Stage)",
-      "company": "THALES SA",
-      "location": "Gironde, Nouvelle-Aquitaine",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Informatique industrielle / Embarqué",
-        "Support / Technicien"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5962899230?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T11:08:19Z",
-      "id": "adz_5962899230",
-      "source": "adzuna",
-      "title": "Stage : Stage – Développement et Amélioration de Projets Informatique & Power BI (H/F) Ingénieur·e Informati F/H",
-      "company": "Safran",
-      "location": "Rue, Abbeville",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Hauts-de-France",
-      "department": "Somme",
-      "city": "Rue",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement",
         "Data / IA"
       ],
       "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5962899244?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T11:08:19Z",
-      "id": "adz_5962899244",
-      "source": "adzuna",
-      "title": "Stage : Offre de Stage: Assistant(e) Analyste Financier - Équipe Finance et Approvisionnement de la DSI F/H",
-      "company": "Safran",
-      "location": "Rue, Abbeville",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Hauts-de-France",
-      "department": "Somme",
-      "city": "Rue",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Autre (informatique)"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5962898920?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T11:08:05Z",
-      "id": "adz_5962898920",
-      "source": "adzuna",
-      "title": "Stage : STAGE - Ingénieur Maintenance Sous-marins H/F",
-      "company": "Naval Group",
-      "location": "Tourlaville, Cherbourg-Octeville",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Normandie",
-      "department": "Manche",
-      "city": "Tourlaville",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Hors informatique"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5962898949?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T11:08:05Z",
-      "id": "adz_5962898949",
-      "source": "adzuna",
-      "title": "Stage : STAGE - Ingénieur méthodes et amélioration continue H/F",
-      "company": "Naval Group",
-      "location": "Var, Provence-Alpes-Côte d'Azur",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Var",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Hors informatique"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5962898941?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T11:08:05Z",
-      "id": "adz_5962898941",
-      "source": "adzuna",
-      "title": "Stage : STAGE - Responsable UX/UI et Design d'information H/F",
-      "company": "Naval Group",
-      "location": "Var, Provence-Alpes-Côte d'Azur",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Var",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5962898251?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T11:07:24Z",
-      "id": "adz_5962898251",
-      "source": "adzuna",
-      "title": "Stage : Chef de projet informatique (F/H) - stage",
-      "company": "Axa",
-      "location": "Hauts-de-Seine, Ile-de-France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Hauts-de-Seine",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Gestion de projet / Business"
-      ],
-      "required_skills": [
-        "Azure"
-      ],
       "responsibilities": [
-        "Faire évoluer l’application selon les besoins de l’équipe",
-        "Assurer la maintenance corrective et la fiabilité de l’outil",
-        "Optimiser les performances et la qualité du code",
-        "Recueillir les besoins métiers et proposer des améliorations",
-        "Assurer le déploiement technique et fonctionnel de l’application dans un environnement Azure"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": [
-        "Azure"
-      ]
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5962898184?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T11:07:18Z",
-      "id": "adz_5962898184",
-      "source": "adzuna",
-      "title": "Stage : STAGE 2027 - Engineering Project Manager Officer (h/f)",
-      "company": "Airbus",
-      "location": "Paris, Ile-de-France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Paris",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Gestion de projet / Business"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5962428247?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-12T04:14:00Z",
-      "id": "adz_5962428247",
-      "source": "adzuna",
-      "title": "Stage - Chef de projet informatique F/H",
-      "company": "Forums Talents Handicap",
-      "location": "Côte-d'Or, Bourgogne-Franche-Comté",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Bourgogne-Franche-Comté",
-      "department": "Côte-d'Or",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Gestion de projet / Business"
-      ],
-      "required_skills": [
-        "IT/OT infrastructures",
-        "modes opératoires informatiques"
-      ],
-      "responsibilities": [
-        "Rédiger des modes opératoires informatiques de reprise d’activité des postes (PCA/PRA)",
-        "Documenter le réseau industriel"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": [
-        "IT/OT infrastructures",
-        "modes opératoires informatiques"
-      ]
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5961630646?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T14:11:34Z",
-      "id": "adz_5961630646",
-      "source": "adzuna",
-      "title": "Stage - Chef de projet informatique F/H",
-      "company": "Framatome",
-      "location": "Côte-d'Or, Bourgogne-Franche-Comté",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Bourgogne-Franche-Comté",
-      "department": "Côte-d'Or",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Gestion de projet / Business"
-      ],
-      "required_skills": [],
-      "responsibilities": [
-        "maintien en condition opérationnelle",
-        "documentation",
-        "sécurisation des infrastructures IT/OT"
+        "Analyser et optimiser l'exploitation des données liées à la gestion des flux",
+        "Découvrez et exploitez les entrepôts"
       ],
       "experience_required": null,
       "compensation_mentioned": null,
@@ -2241,184 +3017,95 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5961261835?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T08:10:20Z",
-      "id": "adz_5961261835",
+      "url": "https://www.adzuna.fr/details/5970391868?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-18T15:21:31Z",
+      "id": "adz_5970391868",
       "source": "adzuna",
-      "title": "Stage - Assistant(e) technicien support informatique (H/F)",
-      "company": "BASSETTI",
-      "location": "Isère, Auvergne-Rhône-Alpes",
+      "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+      "company": "MBDA",
+      "location": "Les Aix-d'Angillon, Bourges",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
-      "region": "Auvergne-Rhône-Alpes",
-      "department": "Isère",
-      "city": null,
+      "region": "Centre",
+      "department": "Cher",
+      "city": "Les Aix-d'Angillon",
       "offer_types": [
         "Stage"
       ],
       "job_families": [
-        "Support / Technicien"
-      ],
-      "required_skills": [],
-      "responsibilities": [
-        "Assistance Utilisateur : Répondre aux demandes d'assistance des utilisateurs, résoudre les problèmes techniques et offrir un excellent service client.",
-        "Maintenance Pré…"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5961244451?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T07:57:49Z",
-      "id": "adz_5961244451",
-      "source": "adzuna",
-      "title": "Offre de Stage: Assistant(e) Analyste Financier - quipe Finance et Approvisionnement de la DSI F/H",
-      "company": "Safran",
-      "location": "France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": null,
-      "department": null,
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Autre (informatique)"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5961244381?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T07:57:49Z",
-      "id": "adz_5961244381",
-      "source": "adzuna",
-      "title": "Stage - Dveloppement et Amlioration de Projets Informatique & Power BI (H/F) Ingnieure Informati F/H",
-      "company": "Safran",
-      "location": "France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": null,
-      "department": null,
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement",
         "Data / IA"
       ],
-      "required_skills": [
-        "Power BI"
-      ],
+      "required_skills": [],
       "responsibilities": [
-        "Développement et amélioration de projets informatiques",
-        "Utilisation de Power BI"
+        "Analyser et optimiser l'exploitation des données liées à la gestion des flux",
+        "Découvrez et exploitez les entrepôts…"
       ],
       "experience_required": null,
       "compensation_mentioned": null,
       "score": 0.0,
       "coverage": 0.0,
       "matched": [],
-      "gaps": [
-        "Power BI"
-      ]
+      "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5960976838?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T04:44:36Z",
-      "id": "adz_5960976838",
+      "url": "https://www.adzuna.fr/details/5970391867?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-18T15:21:31Z",
+      "id": "adz_5970391867",
       "source": "adzuna",
-      "title": "Assistant(e) Green IT & Numérique Responsable H/F",
-      "company": "Crédit Agricole CIB",
-      "location": "Montrouge, Antony",
+      "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+      "company": "MBDA",
+      "location": "Saint-Florent-sur-Cher, Bourges",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
-      "region": "Île-de-France",
-      "department": "Hauts-de-Seine",
-      "city": "Montrouge",
+      "region": "Centre-Val de Loire",
+      "department": "Cher",
+      "city": "Saint-Florent-sur-Cher",
+      "offer_types": [
+        "Stage"
+      ],
+      "job_families": [
+        "Data / IA"
+      ],
+      "required_skills": [],
+      "responsibilities": [
+        "Analyser et optimiser l'exploitation des données liées à la gestion des flux",
+        "Découvrez et exploitez les entrepôts…"
+      ],
+      "experience_required": null,
+      "compensation_mentioned": null,
+      "score": 0.0,
+      "coverage": 0.0,
+      "matched": [],
+      "gaps": []
+    },
+    {
+      "url": "https://www.adzuna.fr/details/5970304985?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-18T14:11:17Z",
+      "id": "adz_5970304985",
+      "source": "adzuna",
+      "title": "Conducteur de lignes (H/F)",
+      "company": "ACTUAL CONCARNEAU",
+      "location": "Concarneau, Quimper",
+      "is_apprenticeship": false,
+      "accessible_disability": false,
+      "publishable": true,
+      "region": "Bretagne",
+      "department": "Finistère",
+      "city": "Concarneau",
       "offer_types": [
         "Non précisé"
       ],
       "job_families": [
-        "Autre (informatique)"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960923852?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T04:13:35Z",
-      "id": "adz_5960923852",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Continuité d'Activité et Résilience SI (F/H)",
-      "company": "Forums Talents Handicap",
-      "location": "Vélizy-Villacoublay, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Vélizy-Villacoublay",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Réseaux / Cybersécurité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960922763?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T04:13:29Z",
-      "id": "adz_5960922763",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Continuité d'Activité et Résilience SI (F/H)",
-      "company": "DASSAULT SYSTEMES",
-      "location": "Vélizy-Villacoublay, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Vélizy-Villacoublay",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Réseaux / Cybersécurité"
+        "Hors informatique"
       ],
       "required_skills": [],
       "responsibilities": [
-        "Participate in the setup and formalization of the continuity plan for IT systems"
+        "Contrôler de façon indépendante une ou plusieurs machines/lignes automatisées en mode standard",
+        "Réaliser la fabrication de la bière en vue de son conditionnement en respectant les procédures",
+        "Piloter l'outil de brassage et la cave automatisés",
+        "Préparer la mouture, élaborer le mout en vue d…"
       ],
       "experience_required": null,
       "compensation_mentioned": null,
@@ -2428,198 +3115,19 @@
       "gaps": []
     },
     {
-      "url": "https://www.adzuna.fr/details/5960920518?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T04:12:47Z",
-      "id": "adz_5960920518",
+      "url": "https://www.adzuna.fr/details/5970114333?utm_medium=api&utm_source=7d6ca879",
+      "date_posted": "2026-11-18T11:15:48Z",
+      "id": "adz_5970114333",
       "source": "adzuna",
-      "title": "Alternance Développeur Web et Support Client - Téteghem-Coudekerque-Village H/F",
-      "company": "ISCOD",
-      "location": "France",
-      "is_apprenticeship": true,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": null,
-      "department": null,
-      "city": null,
-      "offer_types": [
-        "Alternance"
-      ],
-      "job_families": [
-        "Développement",
-        "Support / Technicien"
-      ],
-      "required_skills": [],
-      "responsibilities": [
-        "Travailler sur des projets de développement web",
-        "Fournir un support technique"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960906105?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:49Z",
-      "id": "adz_5960906105",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur DevOps - Conteneurisation, autom H/F (Intérim)",
-      "company": "THALES SA",
-      "location": "Cholet 1er Canton, Cholet",
+      "title": "Stage Informatique : Exploitation de données de flux Supply Chain F/H",
+      "company": "MBDA",
+      "location": "Cher, Centre",
       "is_apprenticeship": false,
       "accessible_disability": false,
       "publishable": true,
-      "region": "Pays de la Loire",
-      "department": "Maine-et-Loire",
-      "city": "Cholet 1er Canton",
-      "offer_types": [
-        "Stage",
-        "CDD"
-      ],
-      "job_families": [
-        "DevOps / Cloud / Systèmes"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960906109?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:49Z",
-      "id": "adz_5960906109",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur informatique quantique | Traitem H/F (Stage)",
-      "company": "THALES SA",
-      "location": "Haute-Garonne, Occitanie",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Occitanie",
-      "department": "Haute-Garonne",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Autre (informatique)"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960906094?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:49Z",
-      "id": "adz_5960906094",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur DevOps : mise à hauteur chaine C H/F (Stage)",
-      "company": "THALES SA",
-      "location": "Gironde, Nouvelle-Aquitaine",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "DevOps / Cloud / Systèmes"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960906045?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:49Z",
-      "id": "adz_5960906045",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Réseaux - Outil de génération de H/F (Stage)",
-      "company": "THALES SA",
-      "location": "Cholet 1er Canton, Cholet",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Pays de la Loire",
-      "department": "Maine-et-Loire",
-      "city": "Cholet 1er Canton",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Réseaux / Cybersécurité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960906008?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:48Z",
-      "id": "adz_5960906008",
-      "source": "adzuna",
-      "title": "Stage : Ingénieur électronique informatique F/M H/F (Stage)",
-      "company": "THALES SA",
-      "location": " Gémenos, La Ciotat",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Bouches-du-Rhône",
-      "city": " Gémenos",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Informatique industrielle / Embarqué"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960906011?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:48Z",
-      "id": "adz_5960906011",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur analyste Data Science - H/F (Stage)",
-      "company": "THALES SA",
-      "location": "Gironde, Nouvelle-Aquitaine",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": null,
+      "region": "Centre",
+      "department": "Cher",
+      "city": "Centre",
       "offer_types": [
         "Stage"
       ],
@@ -2627,429 +3135,10 @@
         "Data / IA"
       ],
       "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960905957?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:48Z",
-      "id": "adz_5960905957",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur informatique industrielle - H/F (Stage)",
-      "company": "THALES SA",
-      "location": "Gironde, Nouvelle-Aquitaine",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Informatique industrielle / Embarqué"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960906019?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:48Z",
-      "id": "adz_5960906019",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur IA agentique et embarquée : cas H/F (Stage)",
-      "company": "THALES SA",
-      "location": "Gironde, Nouvelle-Aquitaine",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA",
-        "Informatique industrielle / Embarqué"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960906026?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:48Z",
-      "id": "adz_5960906026",
-      "source": "adzuna",
-      "title": "STAGE - Project Manager Artificial Intelligence Op H/F (Stage)",
-      "company": "THALES SA",
-      "location": "Élancourt, Versailles",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": "Élancourt",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Data / IA",
-        "Gestion de projet / Business"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960905956?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:48Z",
-      "id": "adz_5960905956",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Validation Vérification et Intég H/F (Stage)",
-      "company": "THALES SA",
-      "location": "Gironde, Nouvelle-Aquitaine",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Nouvelle-Aquitaine",
-      "department": "Gironde",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Test / Qualité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960905945?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-11T03:48:47Z",
-      "id": "adz_5960905945",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur informatique industrielle Envir H/F (Stage)",
-      "company": "THALES SA",
-      "location": "Haute-Garonne, Occitanie",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Occitanie",
-      "department": "Haute-Garonne",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Informatique industrielle / Embarqué"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960527427?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-10T17:53:48Z",
-      "id": "adz_5960527427",
-      "source": "adzuna",
-      "title": "CS27 BAC4 - Stage - Chargé d'automatisation informatique au sein du process Emboutissage (H/F)",
-      "company": "Renault Group",
-      "location": "France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": null,
-      "department": null,
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Autre (informatique)"
-      ],
-      "required_skills": [],
       "responsibilities": [
-        "Work on concrete projects to transform knowledge into skills"
+        "Analyser et optimiser l'exploitation des données liées à la gestion des flux",
+        "Découvrez et exploitez les entrepôts"
       ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960516724?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-10T17:35:44Z",
-      "id": "adz_5960516724",
-      "source": "adzuna",
-      "title": "CS27 Bac5 - Stage Ingénieur Electronique Informatique Systèmes embarqués (H/F)",
-      "company": "Renault Group",
-      "location": "France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": null,
-      "department": null,
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Informatique industrielle / Embarqué"
-      ],
-      "required_skills": [],
-      "responsibilities": [
-        "Work on concrete projects to develop skills",
-        "Collaborate with expert teams and mentors to progress towards diploma"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960398673?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-10T15:03:08Z",
-      "id": "adz_5960398673",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Continuité d'Activité et Résilience SI (F/H)",
-      "company": "Dassault Systèmes",
-      "location": "Yvelines, Ile-de-France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Réseaux / Cybersécurité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5960398626?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-10T15:03:08Z",
-      "id": "adz_5960398626",
-      "source": "adzuna",
-      "title": "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
-      "company": "Sopra Steria",
-      "location": "Alpes-Maritimes, Provence-Alpes-Côte d'Azur",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "DevOps / Cloud / Systèmes"
-      ],
-      "required_skills": [],
-      "responsibilities": [
-        "Organize recruitment forums",
-        "Participate in recruitment forums"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/land/ad/5959822515?se=ekvdGN3h8RGkFs9JnLiCSw&utm_medium=api&utm_source=7d6ca879&v=8FB2E0D4E9D7D4907D456A09B568F31303100B57",
-      "date_posted": "2026-11-10T05:02:06Z",
-      "id": "adz_5959822515",
-      "source": "adzuna",
-      "title": "Stage - Ingénieur(e) SysOps - Digital Platform Services - Biot",
-      "company": "Sopra Steria",
-      "location": "Antibes-Biot, Grasse",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Alpes-Maritimes",
-      "city": "Antibes-Biot",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "DevOps / Cloud / Systèmes"
-      ],
-      "required_skills": null,
-      "responsibilities": null,
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/land/ad/5957772563?se=ekvdGN3h8RGkFs9JnLiCSw&utm_medium=api&utm_source=7d6ca879&v=C77615DCE30061BAE3AF78AB65C64BF2557D1D65",
-      "date_posted": "2026-11-08T07:03:07Z",
-      "id": "adz_5957772563",
-      "source": "adzuna",
-      "title": "Stage - Ingénieur Informatique - Développement macro - V&V F/H",
-      "company": "Direct Emploi",
-      "location": "Collonges, Gex",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Auvergne-Rhône-Alpes",
-      "department": "Ain",
-      "city": "Collonges",
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Développement",
-        "Test / Qualité"
-      ],
-      "required_skills": [],
-      "responsibilities": [
-        "Organiser des forums de recrutement",
-        "Accompagner des entreprises dans leurs recrutements de collaborateurs en situation de handicap",
-        "Participer à l'un des forums de recrutement en cours"
-      ],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5957679831?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-08T05:31:58Z",
-      "id": "adz_5957679831",
-      "source": "adzuna",
-      "title": "Stage - Informatique / Gestion de projet F/H",
-      "company": "Forums Talents Handicap",
-      "location": "Bouches-du-Rhône, Provence-Alpes-Côte d'Azur",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Provence-Alpes-Côte d'Azur",
-      "department": "Bouches-du-Rhône",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Gestion de projet / Business"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5957239460?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-07T18:17:23Z",
-      "id": "adz_5957239460",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Validation Vérification et Intégration d'un système industriel critique - H/F",
-      "company": "Thales",
-      "location": "France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": null,
-      "department": null,
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Informatique industrielle / Embarqué",
-        "Test / Qualité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
-      "experience_required": null,
-      "compensation_mentioned": null,
-      "score": 0.0,
-      "coverage": 0.0,
-      "matched": [],
-      "gaps": []
-    },
-    {
-      "url": "https://www.adzuna.fr/details/5957061698?utm_medium=api&utm_source=7d6ca879",
-      "date_posted": "2026-11-07T15:03:07Z",
-      "id": "adz_5957061698",
-      "source": "adzuna",
-      "title": "STAGE - Ingénieur Continuité d'Activité et Résilience SI (F/H)",
-      "company": "Dassault Systèmes",
-      "location": "Yvelines, Ile-de-France",
-      "is_apprenticeship": false,
-      "accessible_disability": false,
-      "publishable": true,
-      "region": "Île-de-France",
-      "department": "Yvelines",
-      "city": null,
-      "offer_types": [
-        "Stage"
-      ],
-      "job_families": [
-        "Réseaux / Cybersécurité"
-      ],
-      "required_skills": [],
-      "responsibilities": [],
       "experience_required": null,
       "compensation_mentioned": null,
       "score": 0.0,
@@ -3060,59 +3149,54 @@
   ],
   "top_skill_gaps": [
     {
-      "skill": "VBA",
+      "skill": "C++",
+      "count": 3
+    },
+    {
+      "skill": "Web Application Firewall",
       "count": 2
     },
     {
-      "skill": "Kibana",
+      "skill": "ADA",
+      "count": 2
+    },
+    {
+      "skill": "Grafana",
+      "count": 2
+    },
+    {
+      "skill": "Angular",
       "count": 1
     },
     {
-      "skill": "Informatique Industrielle",
+      "skill": "Process Flow Diagrams (PFD)",
       "count": 1
     },
     {
-      "skill": "Automatisme",
+      "skill": "SCADA",
       "count": 1
     },
     {
-      "skill": "Data Science",
+      "skill": "MES",
       "count": 1
     },
     {
-      "skill": "Data Management IA",
+      "skill": "load balancing solutions",
       "count": 1
     },
     {
-      "skill": "LU",
-      "count": 1
-    },
-    {
-      "skill": "XML",
-      "count": 1
-    },
-    {
-      "skill": "Azure",
-      "count": 1
-    },
-    {
-      "skill": "IT/OT infrastructures",
+      "skill": "capteurs",
       "count": 1
     }
   ],
   "top_matched_skills": [
-    {
-      "skill": "Python",
-      "count": 3,
-      "level": 4
-    },
     {
       "skill": "Java",
       "count": 1,
       "level": 3
     },
     {
-      "skill": "Git",
+      "skill": "JavaScript",
       "count": 1,
       "level": 3
     }
