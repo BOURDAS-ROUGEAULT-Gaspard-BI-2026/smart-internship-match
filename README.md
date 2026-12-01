@@ -142,6 +142,45 @@ versionné. Je les relis et les corrige avant tout usage.
 - **Suivi des candidatures** : candidatures envoyées, taux de réponse, entretiens et
   entonnoir. Les données sont saisies à la main dans `docs/data/applications.csv`.
 
+#### Calcul du type d'offre
+
+C'est `offer_types()` dans `scripts/offer_attributes.py`. Les règles sont appliquées dans
+cet ordre :
+
+1. **Motifs sur le titre** (insensibles à la casse). Plusieurs types peuvent être trouvés
+   (« Stage ou alternance » donne les deux), d'où une liste :
+   - **Stage** : `stage`, `stagiaire`, `intern`, `internship`, `PFE`, `fin d'études`
+   - **Alternance** : `alternan…`, `apprenti…`, `contrat pro`
+   - **CDI** : `cdi`
+   - **CDD** : `cdd`, `intérim`
+2. Si le titre ne donne rien et que jobspy a classé l'offre `internship` → **Stage**
+   (toutes les offres jobspy le sont, puisque `fetch_offers_jobspy.py` ne garde qu'elles).
+3. Sinon, si Adzuna indique `contract_type = "permanent"` → **CDI**.
+4. Sinon → **Non précisé**. Le `contract_type = "contract"` d'Adzuna est volontairement
+   ignoré : il ne distingue pas un stage d'un CDD ou d'une mission.
+
+Le calcul est fait au moment de la fusion. `match_offers.py` le refait à partir du titre
+si l'attribut manque, et le dashboard a un dernier repli (« stag » ou « intern » dans le
+titre → Stage, sinon Non précisé). Le champ `is_apprenticeship` est calculé à part, avec
+le motif `alternan|apprenti` : il peut donc différer du type « Alternance », qui reconnaît
+aussi « contrat pro ».
+
+#### Détection des doublons
+
+Aucun script ne supprime de doublon : `merge_offer_sources.py` met simplement les deux
+sources bout à bout. Les doublons sont repérés **dans le dashboard** (`annotate()` dans
+`docs/index.html`), à partir d'une clé construite pour chaque offre :
+
+- titre sans accents, en minuscules, sans le préfixe « Stage : » et avec la ponctuation
+  remplacée par des espaces ;
+- suivi de l'entreprise, sans accents et en minuscules.
+
+Les offres arrivent triées par score décroissant. La première offre qui porte une clé est
+donc la mieux notée : c'est elle qui est gardée. Les suivantes sont marquées
+`duplicate`. Elles ne sont pas supprimées, seulement marquées : elles sont masquées du
+tableau par défaut (case « Masquer les doublons »), retirées du compteur « offres à
+prioriser » et comptées dans la tuile « Doublons » de la santé du pipeline.
+
 **Contrôle de suivi** : le dashboard signale les candidatures **sans réponse depuis plus
 de 10 jours**, avec le message « Relancer ». Il signale aussi des données trop anciennes
 (le workflow tourne chaque lundi).
@@ -163,6 +202,12 @@ Sur le dernier run local : 118 offres (100 Adzuna, 18 Indeed).
 - **Recherche peu précise.** La recherche Adzuna renvoie des doublons et des offres qui ne
   sont pas des stages (alternance, CDI hors informatique). Le dashboard les compte et
   permet de les masquer.
+- **Détection des doublons approximative.** Le lieu ne fait pas partie de la clé : un même
+  poste ouvert dans deux villes chez la même entreprise est compté comme doublon. Deux
+  offres sans entreprise mais au même titre sont aussi confondues. Entre deux sources,
+  un même poste peut ne pas être reconnu si l'entreprise n'est pas écrite pareil. Enfin,
+  les doublons étant marqués seulement dans le dashboard, ils passent quand même par
+  l'extraction Ollama.
 - **Champs absents.** Adzuna n'indique ni l'alternance ni l'accessibilité aux personnes
   handicapées : `is_apprenticeship` est déduit du titre et `accessible_disability` vaut
   toujours `false`.
